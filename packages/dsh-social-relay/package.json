@@ -1,0 +1,19 @@
+{
+  "name": "dsh-social-relay",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Relay for DSH Social: one small text room over WebSocket with SQLite history.",
+  "main": "src/relay.js",
+  "scripts": {
+    "start": "node --experimental-sqlite src/server.js",
+    "invite": "node --experimental-sqlite src/cli.js invite",
+    "test": "node --experimental-sqlite --test test/relay.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "dsh-social-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "npm run test --workspaces --if-present",
+    "start:relay": "npm run start --workspace dsh-social-relay",
+    "invite": "npm run invite --workspace dsh-social-relay --",
+    "tunnel": "node scripts/tunnel.mjs",
+    "peer": "node scripts/peer.mjs"
+  },
+  "devDependencies": {
+    "localtunnel": "^2.0.2"
+  }
+}

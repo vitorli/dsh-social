@@ -1,0 +1,7 @@
+node_modules/
+packages/dsh-social-relay/data/
+*.db
+*.db-wal
+*.db-shm
+*.tgz
+.DS_Store
