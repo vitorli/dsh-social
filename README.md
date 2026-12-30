@@ -51,6 +51,18 @@ npm run peer -- "http://localhost:8787/invite/<код>" "Боб"
 Печатай в консоль — сообщения уйдут в комнату, ответы из DSH появятся там же.
 `/who` показывает участников, `/quit` выключает консольного пира.
 
+## Другу: установка и вход
+
+Опубликовано: https://github.com/vitorli/dsh-social (релиз
+[v0.1.0](https://github.com/vitorli/dsh-social/releases/tag/v0.1.0)).
+
+1. В DSH открыть **Plugins → Add plugin** и вставить адрес релизного tgz:
+   `https://github.com/vitorli/dsh-social/releases/download/v0.1.0/dsh-social-0.1.0.tgz`
+   (альтернатива — git-спецификация на пакет в монорепо:
+   `github:vitorli/dsh-social#4d1ca0eea2240a85b74a88a4d6b992ddb3478603&path:packages/dsh-social`).
+2. Перезапустить DSH, открыть **Social** в боковой панели.
+3. Вставить одноразовую ссылку-приглашение, придумать ник, нажать «Войти».
+
 ## Установка в профиль DSH
 
 Удобнее всего — штатный менеджер плагинов DSH: **Plugins → Add plugin** и
